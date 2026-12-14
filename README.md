@@ -1,5 +1,11 @@
 # WorkFlowOS 🚀
 
+![FastAPI](https://img.shields.io/badge/FastAPI-Python_3.11%2B-009688?style=flat-square&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-18_%2B_Vite-61DAFB?style=flat-square&logo=react&logoColor=black)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-2.0-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-Compose_Ready-2496ED?style=flat-square&logo=docker&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-0F766E?style=flat-square)
+
 **WorkFlowOS** is an enterprise-grade full-stack SaaS platform for employee, project, task, attendance, leave, performance, and operational workflow management.
 
 Designed with clean architecture, enterprise UI standards, role-based security, predictive AI modules, and production-ready deployment configurations.
